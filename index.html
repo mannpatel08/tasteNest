@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TasteNest Navbar</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link href="bootstrap/css/fonts.css" rel="stylesheet">
+    <!-- Bootstrap 5 CSS (Used for basic flex/layout structure) -->
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Full Width Header Section -->
+    <header class="">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="./img/TesteNest (1).png" alt="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent ">
+                    <ul class="navbar-nav mb-2 mb-lg-0 mx-auto">
+                        <li class="nav-item dropdown px-2">
+                            <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Home
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item px-2">
+                            <a class="nav-link" href="#">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Shop
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown px-2">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Blog
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown px-2">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Pages
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item px-2">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                    </ul>
+
+                </div>
+                <div class="cart">
+                    <img src="./img/Container (3).png" alt="cart" class="me-3 ">
+                    <a href="#" class="btn btn-warning contact-btn">Contact Us</a>
+                    <img src="./img/Container (4).png" alt="toggleHeader" class="toggleHeader ms-3">
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero-section">
+            <div class="container">
+
+                <!-- Content Row -->
+                <div class="row align-items-center my-auto position-relative">
+
+                    <!-- Left Column: Content -->
+                    <div class="col-lg-6 hero-content-col px-md-5">
+                        <span class="delivery-badge mb-3 d-inline-block">Fastest Delivery & Easy Pickup</span>
+                        <h1 class="hero-title">Kings Burger</h1>
+                        <p class="hero-lead text-muted-custom">
+                            Good food starts with good ingredients. We only bring you the best.
+                        </p>
+
+                        <div class="hero-actions-row d-flex align-items-center flex-wrap gap-4 mt-4">
+                            <a href="#" class="btn-hero-red">View Our Menu</a>
+                            <div class="rating-stars-wrapper d-flex align-items-center gap-2">
+                                <span class="stars-gold">★★★★★</span>
+                                <span class="rating-number">4.8</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Product Image & Backdrop -->
+                    <div class="col-lg-6 position-relative hero-burger-col mt-5 mt-lg-0 text-end">
+
+                        <!-- Flying Cheeseburger Image -->
+                        <div class="burger-image-container">
+                            <img src="./img/burger_hero.png" alt="Delicious Kings Burger"
+                                class="burger-hero-img img-fluid">
+                        </div>
+
+                        <!-- Yellow Discount Badge -->
+                        <div class="discount-badge">
+                            <span class="upto">UPTO</span>
+                            <span class="pct">20%</span>
+                            <span class="disc">DISCOUNT</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Slider Footer Controls -->
+                <div class="row hero-slider-footer py-4 position-relative z-3 w-100">
+                    <div class="col-12 d-flex justify-content-between align-items-center">
+                        <div class="slider-arrow-btn arrow-left">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="#ffffff" stroke-width="2.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="slider-dots-wrapper d-flex gap-2">
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                        <div class="slider-arrow-btn arrow-right">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="#ffffff" stroke-width="2.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <section class="about-section" id="about">
+        <div class="container">
+
+            <!-- Section Header -->
+            <div class="about-header text-center">
+                <span class="about-subtitle">ABOUT THE FOOD RESTAURANT</span>
+                <h2 class="about-title">Perfect Place For An Exceptional<br>Experience</h2>
+            </div>
+
+            <!-- About Content Row -->
+            <div class="row align-items-center mt-5">
+
+                <!-- Left: Two Oval Images -->
+                <div class="col-lg-5">
+                    <div class="about-images-wrapper d-flex align-items-center gap-4">
+                        <div class="about-img-oval about-img-1">
+                            <img src="./img/chef_worker.png" alt="Professional Chef at Work">
+                        </div>
+                        <div class="about-img-oval about-img-2">
+                            <img src="./img/phone_food_app.png" alt="Food Delivery App on Phone">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Text & Features -->
+                <div class="col-lg-7 ps-lg-5 mt-5 mt-lg-0">
+                    <p class="about-description">
+                        Nisl quam nestibulum ac quam nec odio elementu sceisue
+                        the aucan ligula. Orci varius natoque pena culus mus
+                        nellentesque ha um ac quam nec odio aibulum ac quam nec
+                        odio elbine.
+                    </p>
+
+                    <!-- Feature 1: Online Food Ordering -->
+                    <div class="about-feature d-flex align-items-start gap-3 mt-4">
+                        <div class="about-feature-icon">
+                            <svg width="30" height="30" viewBox="0 0 40 40" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8 12H32L30 32H10L8 12Z" stroke="#ffb713" stroke-width="2"
+                                    stroke-linejoin="round" />
+                                <path d="M15 12V8C15 5.79086 16.7909 4 19 4H21C23.2091 4 25 5.79086 25 8V12"
+                                    stroke="#ffb713" stroke-width="2" stroke-linecap="round" />
+                                <path d="M16 20H24M20 16V24" stroke="#ffb713" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="about-feature-title">Online Food Ordering</h4>
+                            <p class="about-feature-desc">Easy Food delivery from the best restaurants.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2: 100% Healthy Food -->
+                    <div class="about-feature d-flex align-items-start gap-3 mt-4">
+                        <div class="about-feature-icon">
+                            <svg width="30" height="30" viewBox="0 0 40 40" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 4C14 4 8 10 8 18C8 26 14 36 20 36C26 36 32 26 32 18C32 10 26 4 20 4Z"
+                                    stroke="#ffb713" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M20 10V26" stroke="#ffb713" stroke-width="2" stroke-linecap="round" />
+                                <path d="M14 16C16 14 18 14 20 16C22 18 24 18 26 16" stroke="#ffb713" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="about-feature-title">100% Healthy Food</h4>
+                            <p class="about-feature-desc">Eating a wide variety of nutritious Healthy foods</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+       CHOOSE A CATEGORY SECTION
+       ========================================== -->
+    <section class="category-section" id="categories">
+        <div class="container">
+
+            <!-- Section Header -->
+            <div class="category-header text-center">
+                <h2 class="category-title">Choose a Category</h2>
+                <div class="category-underline"></div>
+            </div>
+
+            <!-- Category Cards Row -->
+            <div class="row justify-content-center mt-5">
+
+                <!-- Card 1: Organic Food -->
+                <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
+                    <div class="category-card text-center">
+                        <div class="category-img-stadium">
+                            <img src="./img/Container (7).png" alt=" Organic Food">
+                        </div>
+                        <h5 class="category-card-title">Organic Food</h5>
+                        <p class="category-card-count">12 Dishes in the Menu</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Zinger Burgers -->
+                <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
+                    <div class="category-card text-center">
+                        <div class="category-img-stadium">
+                            <img src="./img/Container (8).png" alt="Zinger Burgers">
+                        </div>
+                        <h5 class="category-card-title">Zinger Burgers</h5>
+                        <p class="category-card-count">04 Dishes in the Menu</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Grill Food -->
+                <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
+                    <div class="category-card text-center">
+                        <div class="category-img-stadium">
+                            <img src="./img/c-3.png" alt="Grill Food">
+                        </div>
+                        <h5 class="category-card-title">Grill Food</h5>
+                        <p class="category-card-count">12 Dishes in the Menu</p>
+                    </div>
+                </div>
+
+                <!-- Card 4: Bar B Q -->
+                <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
+                    <div class="category-card text-center">
+                        <div class="category-img-stadium">
+                            <img src="./img/c-4.png" alt="Bar B Q">
+                        </div>
+                        <h5 class="category-card-title">Bar B Q</h5>
+                        <p class="category-card-count">12 Dishes in the Menu</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Pagination Dots -->
+            <div class="category-dots d-flex justify-content-center gap-2 mt-4">
+                <span class="cat-dot active"></span>
+                <span class="cat-dot"></span>
+                <span class="cat-dot"></span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- how-we-work.html -->
+    <section class="how-work py-120">
+        <div class="container-fluid px-0">
+            <div class="work-wrapper">
+
+                <!-- Background Shape -->
+                <div class="work-shape"></div>
+
+                <div class="row align-items-center">
+
+                    <!-- Left Content -->
+                    <div class="col-lg-10">
+                        <div class="work-content">
+
+                            <span class="small-title text-uppercase letter-space">
+                                Easy Order In 3 Steps
+                            </span>
+
+                            <h2 class="work-title">How We Work</h2>
+
+                            <div class="row mt-5">
+
+                                <!-- Step 1 -->
+                                <div class="col-md-4">
+                                    <div class="work-box">
+                                        <div class="icon-box">
+                                            <span class="count">1</span>
+
+                                            <img src="./img/menu.png.png" alt="">
+                                        </div>
+
+                                        <h4>Explore Menu</h4>
+
+                                        <p>
+                                            A range of powerful tools for viewing,
+                                            querying and filtering your data.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Step 2 -->
+                                <div class="col-md-4">
+                                    <div class="work-box">
+                                        <div class="icon-box">
+                                            <span class="count">2</span>
+
+                                            <img src="./img/img2.png.png" alt="">
+                                        </div>
+
+                                        <h4>Choose a Dish</h4>
+
+                                        <p>
+                                            A range of powerful tools for viewing,
+                                            querying and filtering your data.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Step 3 -->
+                                <div class="col-md-4">
+                                    <div class="work-box">
+                                        <div class="icon-box">
+                                            <span class="count">3</span>
+
+                                            <img src="./img/img3.png.png" alt="">
+                                        </div>
+
+                                        <h4>Place Order</h4>
+
+                                        <p>
+                                            A range of powerful tools for viewing,
+                                            querying and filtering your data.
+                                        </p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Image -->
+                    <div class="col-lg-2 position-relative">
+                        <div class="work-image text-center">
+                            <img src="./img/vid.png" alt="">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+   FAST FOOD MENU SECTION
+========================================== -->
+
+    <section class="fast-food-section py-120">
+
+        <div class="container">
+
+            <!-- SECTION TITLE -->
+
+            <div class="text-center mb-5">
+
+                <h2 class="fast-food-title">Fast Food Menus</h2>
+
+                <div class="fast-food-line"></div>
+
+            </div>
+
+            <!-- FOOD GRID -->
+
+            <div class="row g-4">
+
+                <!-- CARD 1 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="food-card">
+
+                        <div class="food-img-box">
+                            <img src="./img/pizza.png" alt="">
+                        </div>
+
+                        <div class="food-content">
+                            <h4>Shroom Bacon Burger</h4>
+                            <span>$11.76</span>
+                        </div>
+
+                        <div class="food-cart">
+                            <img src="./img/bag.png" alt="">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 2 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="food-card">
+
+                        <div class="food-img-box">
+                            <img src="./img/pizza.png" alt="">
+                        </div>
+
+                        <div class="food-content">
+                            <h4>Delicious Black Coffee</h4>
+                            <span>$11.76</span>
+                        </div>
+
+                        <div class="food-cart">
+                            <img src="./img/bag.png" alt="">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 3 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="food-card">
+
+                        <div class="food-img-box">
+                            <img src="./img/pizza.png" alt="">
+                        </div>
+
+                        <div class="food-content">
+                            <h4>BBQ Chicken Pizza New</h4>
+                            <span>$13.17</span>
+                        </div>
+
+                        <div class="food-cart">
+                            <img src="./img/bag.png" alt="">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 4 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="food-card">
+
+                        <div class="food-img-box">
+                            <img src="./img/pizza.png" alt="">
+                        </div>
+
+                        <div class="food-content">
+                            <h4>Crispy Fried Chicken</h4>
+                            <span>$15.10</span>
+                        </div>
+
+                        <div class="food-cart">
+                            <img src="./img/bag.png" alt="">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 5 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="food-card">
+
+                        <div class="food-img-box">
+                            <img src="./img/pizza.png" alt="">
+                        </div>
+
+                        <div class="food-content">
+                            <h4>Zinger Double Burger</h4>
+                            <span>$20.10</span>
+                        </div>
+
+                        <div class="food-cart">
+                            <img src="./img/bag.png" alt="">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 6 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="food-card">
+
+                        <div class="food-img-box">
+                            <img src="./img/pizza.png" alt="">
+                        </div>
+
+                        <div class="food-content">
+                            <h4>Margherita Pizza New</h4>
+                            <span>$15.80</span>
+                        </div>
+
+                        <div class="food-cart">
+                            <img src="./img/bag.png" alt="">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 7 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="food-card">
+
+                        <div class="food-img-box">
+                            <img src="./img/pizza.png" alt="">
+                        </div>
+
+                        <div class="food-content">
+                            <h4>Crispy Fried Chicken</h4>
+                            <span>$10.85</span>
+                        </div>
+
+                        <div class="food-cart">
+                            <img src="./img/bag.png" alt="">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 8 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="food-card">
+
+                        <div class="food-img-box">
+                            <img src="./img/pizza.png" alt="">
+                        </div>
+
+                        <div class="food-content">
+                            <h4>Black Pepper Burger</h4>
+                            <span>$10.85</span>
+                        </div>
+
+                        <div class="food-cart">
+                            <img src="./img/bag.png" alt="">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- OPENING TIME CARD -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="opening-card">
+
+                        <h3>OPENING TIMES</h3>
+
+                        <div class="opening-time d-flex justify-content-between">
+                            <span>Mon</span>
+                            <span>17:00 to 23:00</span>
+                        </div>
+
+                        <div class="opening-time d-flex justify-content-between">
+                            <span>Tue</span>
+                            <span>17:00 to 23:00</span>
+                        </div>
+
+                        <div class="opening-contact">
+                            <h4>+1234 567 891</h4>
+                            <p>Avenue New Town 124 United State</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+   SERVICES SECTION
+========================================== -->
+
+    <section class="services-section py-120">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <!-- LEFT CONTENT -->
+
+                <div class="col-lg-5 ml-3">
+
+                    <!-- TITLE -->
+
+                    <div class="services-heading">
+
+                        <span class="services-subtitle">
+                            FOOD SERVICESA
+                        </span>
+
+                        <h2 class="services-title">
+                            We Provide Best <br>
+                            Services
+                        </h2>
+
+                    </div>
+
+                    <!-- SERVICES GRID -->
+
+                    <div class="row gy-5">
+
+                        <!-- ITEM 1 -->
+
+                        <div class="col-md-6">
+
+                            <div class="service-box">
+
+                                <div class="service-icon">
+                                    <img src="./img/tea-pot.png" alt="">
+                                </div>
+
+                                <h4>Afternoon Tea</h4>
+
+                                <p>
+                                    Nisl quam nestibulum ac quam nec au
+                                    gula Orci variusNisl quam nesti.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- ITEM 2 -->
+
+                        <div class="col-md-6">
+
+                            <div class="service-box">
+
+                                <div class="service-icon">
+                                    <img src="./img/tea-pot.png" alt="">
+                                </div>
+
+                                <h4>Wine & Cocktails</h4>
+
+                                <p>
+                                    Nisl quam nestibulum ac quam nec au
+                                    gula Orci variusNisl quam nesti.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- ITEM 3 -->
+
+                        <div class="col-md-6">
+
+                            <div class="service-box">
+
+                                <div class="service-icon">
+                                    <img src="./img/tea-pot.png" alt="">
+                                </div>
+
+                                <h4>Takeaway & Delivery</h4>
+
+                                <p>
+                                    Nisl quam nestibulum ac quam nec au
+                                    gula Orci variusNisl quam nesti.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- ITEM 4 -->
+
+                        <div class="col-md-6">
+
+                            <div class="service-box">
+
+                                <div class="service-icon">
+                                    <img src="./img/tea-pot.png" alt="">
+                                </div>
+
+                                <h4>Alfresco Dining</h4>
+
+                                <p>
+                                    Nisl quam nestibulum ac quam nec au
+                                    gula Orci variusNisl quam nesti.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT IMAGE -->
+
+                <div class="col-lg-7">
+
+                    <div class="service-food-image text-center">
+
+                        <img src="./img//service.png" alt="">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+   BEST SELLER DEALS SECTION
+========================================== -->
+
+    <section class="best-deals">
+
+        <div class="container">
+
+            <!-- TITLE -->
+
+            <div class="deals-heading mb-5">
+
+                <span class="deal-subtitle">
+                    WEEKLY SPECIAL
+                </span>
+
+                <h2 class="deal-title">
+                    Best Seller Deals
+                </h2>
+
+            </div>
+
+            <!-- MAIN BOX -->
+
+            <div class="deal-wrapper">
+
+                <div class="row align-items-center">
+
+                    <!-- LEFT MENU -->
+
+                    <div class="col-lg-5">
+
+                        <div class="deal-left">
+
+                            <div class="deal-item">
+                                <span></span>
+                                Fish Vegetables
+                            </div>
+
+                            <div class="deal-item active">
+                                <span></span>
+                                Buffet Vegas
+                            </div>
+
+                            <div class="deal-item">
+                                <span></span>
+                                Fish Fry Grilled
+                            </div>
+
+                            <div class="deal-item">
+                                <span></span>
+                                Tasty Snacks
+                            </div>
+
+                            <div class="deal-item">
+                                <span></span>
+                                Smoked Chicke
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CENTER IMAGE -->
+
+                    <div class="deal-burger">
+
+                        <img src="./img/bug.png" alt="">
+
+                    </div>
+
+                    <!-- RIGHT CONTENT -->
+
+                    <div class="col-lg-7">
+
+                        <div class="deal-right">
+
+                            <h3>Buffet Vegas</h3>
+
+                            <div class="deal-features">
+
+                                <div class="feature-col">
+
+                                    <p>✔ Fresh & Tasty</p>
+                                    <p>✔ 100 Fresh Ingredients</p>
+
+                                </div>
+
+                                <div class="feature-col">
+
+                                    <p>✔ Best in organic foods</p>
+                                    <p>✔ Better for your Health</p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="deal-price">
+
+                                <span class="new-price">$10.85</span>
+
+                                <span class="old-price">$14.85</span>
+
+                            </div>
+
+                            <a href="#" class="deal-btn">
+                                Product
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+   COMPLIMENTARY SECTION
+========================================== -->
+
+    <section class="complimentary-section py-120">
+
+        <div class="container">
+
+            <!-- TITLE -->
+
+            <div class="complimentary-heading text-center">
+
+                <h2>
+                    A Complimentary Cocktail, Coffee, <br>
+                    Ice-Tea For You.
+                </h2>
+
+                <p>
+                    Enjoy a Cosmopolitian or a non-alcoholic espresso martini.
+                </p>
+
+            </div>
+
+            <!-- PRODUCT ROW -->
+
+            <div class="row justify-content-center g-4 mt-4">
+
+                <!-- CARD 1 -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="complimentary-card">
+
+                        <div class="complimentary-top">
+
+                            <div class="pink-shape"></div>
+
+                            <img src="./img/pizza.png" alt="">
+                        </div>
+
+                        <div class="complimentary-content">
+
+                            <small>100 grams</small>
+
+                            <h4>
+                                Crispy Fried <br>
+                                Chicken
+                            </h4>
+
+                            <div class="complimentary-price">
+
+                                <span class="old-price">$11.85</span>
+
+                                <span class="new-price">$10.85</span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="complimentary-cart">
+
+                            <img src="./img/bag.png" alt="">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 2 -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="complimentary-card">
+
+                        <div class="complimentary-top">
+
+                            <div class="pink-shape"></div>
+
+                            <img src="./img/pizza.png" alt="">
+                        </div>
+
+                        <div class="complimentary-content">
+
+                            <small>100 grams</small>
+
+                            <h4>
+                                BBQ Chicken Pizza <br>
+                                New
+                            </h4>
+
+                            <div class="complimentary-price">
+
+                                <span class="new-price">$13.17</span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="complimentary-cart">
+
+                            <img src="./img/bag.png" alt="">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 3 -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="complimentary-card">
+
+                        <div class="complimentary-top">
+
+                            <div class="pink-shape"></div>
+
+                            <img src="./img/pizza.png" alt="">
+                        </div>
+
+                        <div class="complimentary-content">
+
+                            <small>100 grams</small>
+
+                            <h4>
+                                Delicious Black <br>
+                                Coffee
+                            </h4>
+
+                            <div class="complimentary-price">
+
+                                <span class="old-price">$21.76</span>
+
+                                <span class="new-price">$11.76</span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="complimentary-cart">
+
+                            <img src="./img/bag.png" alt="">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 4 -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="complimentary-card">
+
+                        <div class="complimentary-top">
+
+                            <div class="pink-shape"></div>
+
+                            <img src="./img/pizza.png" alt="">
+                        </div>
+
+                        <div class="complimentary-content">
+
+                            <small>100 grams</small>
+
+                            <h4>
+                                Margherita Pizza <br>
+                                New
+                            </h4>
+
+                            <div class="complimentary-price">
+
+                                <span class="new-price">$15.80</span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="complimentary-cart">
+
+                            <img src="./img/bag.png" alt="">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BOTTOM TEXT -->
+
+            <div class="booking-text text-center mt-5">
+
+                Booking Calling 24/7:
+                <span>+12 345 67890</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+   INSTAGRAM GALLERY SECTION
+========================================== -->
+
+    <section class="instagram-section py-120">
+
+        <div class="container-fluid">
+
+            <!-- TOP -->
+
+            <div class="instagram-heading text-center">
+
+                <div class="instagram-icon">
+
+                    <img src="./img/insta.png" alt="">
+
+                </div>
+
+                <h2>Follow BravisThemes</h2>
+
+                <p>
+                    Join our community to inspire your desires
+                </p>
+
+            </div>
+
+            <!-- GALLERY -->
+
+            <div class="instagram-gallery">
+
+                <div class="gallery-item">
+                    <img src="./img/brow.png" alt="">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="./img/brow.png" alt="">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="./img/brow.png" alt="">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="./img/brow.png" alt="">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="./img/brow.png" alt="">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+   FOOTER SECTION
+========================================== -->
+
+    <footer class="footer-section">
+
+        <div class="container">
+
+            <div class="row gy-5">
+
+                <!-- LEFT BOX -->
+
+                <div class="col-lg-3">
+
+                    <div class="footer-info-box">
+
+                        <img src="./img/white-logo.png">
+
+                        <ul>
+
+                            <li>
+                                Tuesday – Saturday: 12:00pm – 23:00pm
+                            </li>
+
+                            <li>
+                                Closed on Sunday
+                            </li>
+
+                        </ul>
+
+                        <p>
+                            5 star rated on TripAdvisor
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- ABOUT -->
+
+                <div class="col-lg-2 offset-lg-1">
+
+                    <div class="footer-links">
+
+                        <h4>About</h4>
+
+                        <ul>
+
+                            <li><a href="#">Fredoka One</a></li>
+                            <li><a href="#">Special Dish</a></li>
+                            <li><a href="#">Reservation</a></li>
+                            <li><a href="#">Contact</a></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <!-- MENU -->
+
+                <div class="col-lg-2">
+
+                    <div class="footer-links">
+
+                        <h4>Menu</h4>
+
+                        <ul>
+
+                            <li><a href="#">Steaks</a></li>
+                            <li><a href="#">Burgers</a></li>
+                            <li><a href="#">Coctails</a></li>
+                            <li><a href="#">Bar B Q</a></li>
+                            <li><a href="#">Desserts</a></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <!-- NEWSLETTER -->
+
+                <div class="col-lg-3">
+
+                    <div class="footer-newsletter">
+
+                        <h4>Newsletter</h4>
+
+                        <p>
+                            Get recent news and updates.
+                        </p>
+
+                        <form>
+
+                            <input type="email" placeholder="Email Address">
+
+                            <button type="submit">
+                                Subscribe
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FOOTER BOTTOM -->
+
+            <div class="footer-bottom">
+
+                <div class="footer-line"></div>
+
+                <div class="footer-bottom-content">
+
+                    <div class="copyright">
+
+                        <span>© 2025 TasteNest</span> |
+                        All shawonetc3 Themes
+
+                    </div>
+
+                    <div class="footer-social">
+
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+    <!-- Bootstrap 5 JavaScript Bundle (Local) -->
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
